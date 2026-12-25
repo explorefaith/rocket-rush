@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0" stop-color="#1b2460"/><stop offset=".55" stop-color="#0b1133"/><stop offset="1" stop-color="#040714"/>
+    </radialGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fb6e8"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#5d8fd6"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7c4"/><stop offset=".4" stop-color="#ffb24a"/><stop offset="1" stop-color="#ff4d3d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#7c3f9e"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="384" height="384" rx="92" fill="url(#bg)" stroke="#4de8ff" stroke-width="3.5"/>
+  <g fill="#cfe8ff">
+    <circle cx="62" cy="70" r="2.4"/><circle cx="110" cy="42" r="1.6"/><circle cx="332" cy="64" r="2.2"/>
+    <circle cx="350" cy="140" r="1.6"/><circle cx="58" cy="170" r="1.8"/><circle cx="300" cy="36" r="1.5"/>
+    <circle cx="86" cy="242" r="1.6"/><circle cx="342" cy="230" r="2"/>
+  </g>
+  <circle cx="74" cy="330" r="92" fill="url(#planet)" opacity=".8"/>
+  <ellipse cx="74" cy="330" rx="132" ry="26" fill="none" stroke="#ffcf9a" stroke-width="7" opacity=".55" transform="rotate(-18 74 330)"/>
+  <g filter="url(#glow)">
+    <path d="M166 236 C150 250 146 272 148 288 C158 276 168 268 180 264 Z" fill="#ff5e7a"/>
+    <path d="M234 236 C250 250 254 272 252 288 C242 276 232 268 220 264 Z" fill="#ff5e7a"/>
+    <path d="M200 276 C176 300 172 326 176 348 C186 332 194 322 200 316 C206 322 214 332 224 348 C228 326 224 300 200 276 Z" fill="url(#flame)"/>
+    <path d="M200 108 C226 140 232 190 224 244 L176 244 C168 190 174 140 200 108 Z" fill="url(#hull)"/>
+    <path d="M200 108 L200 244" stroke="#dceeff" stroke-width="2" opacity=".6"/>
+  </g>
+  <circle cx="200" cy="172" r="19" fill="#0c1e4a" stroke="#4de8ff" stroke-width="3.5"/>
+  <circle cx="193" cy="165" r="5" fill="#9be9ff" opacity=".8"/>
+  <path d="M186 232 H214" stroke="#ff7a3d" stroke-width="6" stroke-linecap="round"/>
+  <g filter="url(#glow)" stroke="#ffb24a" stroke-width="4" stroke-linecap="round">
+    <path d="M256 164 H282 M262 150 H280"/><path d="M118 190 H144 M120 204 H140"/>
+  </g>
+  <text x="200" y="342" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="42" font-weight="900" letter-spacing="5" fill="#ffffff">ROCKET</text>
+  <text x="204" y="378" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="30" font-weight="900" letter-spacing="14" fill="#ff9a3c">RUSH</text>
+</svg>
